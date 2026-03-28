@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+body {
+  background: #07070d;
+  color: #eeeef8;
+  font-family: 'Space Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #0e0e17; }
+::-webkit-scrollbar-thumb { background: #2a2a40; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #ff3d6b; }
+
+.glow-red { box-shadow: 0 0 20px rgba(255,61,107,0.25); }
+.glow-blue { box-shadow: 0 0 20px rgba(61,142,255,0.2); }
+.glow-green { box-shadow: 0 0 20px rgba(0,214,143,0.2); }
+
+@keyframes blink { 0%,100% { opacity:1 } 50% { opacity:0.3 } }
+@keyframes slideUp { from { opacity:0; transform:translateY(12px) } to { opacity:1; transform:translateY(0) } }
+@keyframes loadbar { 0% { transform:translateX(-100%) } 100% { transform:translateX(100%) } }
+@keyframes pulse-border { 0%,100% { border-color: rgba(255,61,107,0.4) } 50% { border-color: rgba(255,61,107,0.9) } }
+
+.animate-slide-up { animation: slideUp 0.3s ease forwards; }
+.animate-blink { animation: blink 1.4s infinite; }
